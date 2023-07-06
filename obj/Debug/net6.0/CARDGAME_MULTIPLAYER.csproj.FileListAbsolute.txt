@@ -1,0 +1,15 @@
+C:\Users\dharmabala.paramanan\source\repos\CARDGAME_MULTIPLAYER\CARDGAME_MULTIPLAYER\bin\Debug\net6.0\CARDGAME_MULTIPLAYER.exe
+C:\Users\dharmabala.paramanan\source\repos\CARDGAME_MULTIPLAYER\CARDGAME_MULTIPLAYER\bin\Debug\net6.0\CARDGAME_MULTIPLAYER.deps.json
+C:\Users\dharmabala.paramanan\source\repos\CARDGAME_MULTIPLAYER\CARDGAME_MULTIPLAYER\bin\Debug\net6.0\CARDGAME_MULTIPLAYER.runtimeconfig.json
+C:\Users\dharmabala.paramanan\source\repos\CARDGAME_MULTIPLAYER\CARDGAME_MULTIPLAYER\bin\Debug\net6.0\CARDGAME_MULTIPLAYER.dll
+C:\Users\dharmabala.paramanan\source\repos\CARDGAME_MULTIPLAYER\CARDGAME_MULTIPLAYER\bin\Debug\net6.0\CARDGAME_MULTIPLAYER.pdb
+C:\Users\dharmabala.paramanan\source\repos\CARDGAME_MULTIPLAYER\CARDGAME_MULTIPLAYER\obj\Debug\net6.0\CARDGAME_MULTIPLAYER.csproj.AssemblyReference.cache
+C:\Users\dharmabala.paramanan\source\repos\CARDGAME_MULTIPLAYER\CARDGAME_MULTIPLAYER\obj\Debug\net6.0\CARDGAME_MULTIPLAYER.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dharmabala.paramanan\source\repos\CARDGAME_MULTIPLAYER\CARDGAME_MULTIPLAYER\obj\Debug\net6.0\CARDGAME_MULTIPLAYER.AssemblyInfoInputs.cache
+C:\Users\dharmabala.paramanan\source\repos\CARDGAME_MULTIPLAYER\CARDGAME_MULTIPLAYER\obj\Debug\net6.0\CARDGAME_MULTIPLAYER.AssemblyInfo.cs
+C:\Users\dharmabala.paramanan\source\repos\CARDGAME_MULTIPLAYER\CARDGAME_MULTIPLAYER\obj\Debug\net6.0\CARDGAME_MULTIPLAYER.csproj.CoreCompileInputs.cache
+C:\Users\dharmabala.paramanan\source\repos\CARDGAME_MULTIPLAYER\CARDGAME_MULTIPLAYER\obj\Debug\net6.0\CARDGAME_MULTIPLAYER.dll
+C:\Users\dharmabala.paramanan\source\repos\CARDGAME_MULTIPLAYER\CARDGAME_MULTIPLAYER\obj\Debug\net6.0\refint\CARDGAME_MULTIPLAYER.dll
+C:\Users\dharmabala.paramanan\source\repos\CARDGAME_MULTIPLAYER\CARDGAME_MULTIPLAYER\obj\Debug\net6.0\CARDGAME_MULTIPLAYER.pdb
+C:\Users\dharmabala.paramanan\source\repos\CARDGAME_MULTIPLAYER\CARDGAME_MULTIPLAYER\obj\Debug\net6.0\CARDGAME_MULTIPLAYER.genruntimeconfig.cache
+C:\Users\dharmabala.paramanan\source\repos\CARDGAME_MULTIPLAYER\CARDGAME_MULTIPLAYER\obj\Debug\net6.0\ref\CARDGAME_MULTIPLAYER.dll
